@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:13:26.168Z",
+  "generated_at": "2026-12-05T08:03:17.337Z",
   "top": [
     {
       "tag": "2.1.2",
@@ -54,11 +54,11 @@
       "name": "v2.0.2",
       "prerelease": false,
       "published_at": "2025-08-27T16:51:29Z",
-      "downloads": 6,
+      "downloads": 7,
       "assets": [
         {
           "name": "engie_ro-2.0.2.zip",
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/boogytotyo/engie_ro/releases/download/v2.0.2/engie_ro-2.0.2.zip"
         },
         {
