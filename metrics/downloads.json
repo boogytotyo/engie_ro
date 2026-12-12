@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T15:24:38.963Z",
+  "generated_at": "2026-12-12T14:55:27.103Z",
   "repository": "boogytotyo/engie_ro",
-  "total_downloads": 115,
+  "total_downloads": 116,
   "per_release": [
     {
       "tag": "2.1.2",
@@ -128,7 +128,7 @@
       "name": "v2.0.2",
       "prerelease": false,
       "published_at": "2025-08-27T16:51:29Z",
-      "downloads": 7,
+      "downloads": 8,
       "assets": [
         {
           "name": "engie_ro-2.0.2.zip",
@@ -142,7 +142,7 @@
         },
         {
           "name": "v2.0.2.zip",
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/boogytotyo/engie_ro/releases/download/v2.0.2/v2.0.2.zip"
         }
       ]
@@ -268,7 +268,7 @@
     {
       "tag": "v2.0.2",
       "name": "v2.0.2.zip",
-      "download_count": 1,
+      "download_count": 2,
       "browser_download_url": "https://github.com/boogytotyo/engie_ro/releases/download/v2.0.2/v2.0.2.zip"
     },
     {
